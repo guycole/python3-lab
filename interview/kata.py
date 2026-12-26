@@ -3,6 +3,8 @@
 # Description: interview drill 
 # 5 minutes to replicate from memory
 #
+import os
+from collections import defaultdict
 
 class Solution:
 
@@ -25,6 +27,7 @@ class Solution:
 
         # demo list
         targets = ['a', 'b', 'c']
+        targets = [chr(i) for i in range(ord('a'), ord('d'))]
 
         # visit each pair of targets
         for ndx1 in range(len(targets)):
@@ -47,6 +50,7 @@ class Solution:
         print(buffer)
 
         # list comprehension
+        lc = [x for x in range(11)]
         lc = [x*x for x in range(11) if x % 2 == 0]
         print(lc)
 
@@ -102,7 +106,12 @@ class Solution:
 
             print()
 
-        return
+        # directory walk
+        path = "."
+        for current_dir, directories, files in os.walk(path):
+            for file in files:
+                fullpath = f"{current_dir}/{file}"
+                print(fullpath)
 
 if __name__ == '__main__':
     print("main")

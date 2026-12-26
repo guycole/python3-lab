@@ -1,0 +1,36 @@
+{
+  "source_file": "/Users/gsc/github/python3-lab/interview2/raw_telemetry/overlap_late.bin",
+  "processed_at": "2026-09-17T18:54:43Z",
+  "batch_point_count": 4,
+  "accepted_point_count": 3,
+  "points": [
+    {
+      "timestamp": "2026-08-31T04:55:30Z",
+      "latitude": 34.002,
+      "longitude": -118.002,
+      "altitude": 520.0,
+      "temperature_1": 45.1
+    },
+    {
+      "timestamp": "2026-08-31T04:55:25Z",
+      "latitude": 34.0015,
+      "longitude": -118.0015,
+      "altitude": 515.0,
+      "temperature_1": 47.0
+    },
+    {
+      "timestamp": "2026-08-31T04:56:10Z",
+      "latitude": 34.006,
+      "longitude": -118.006,
+      "altitude": 560.0,
+      "temperature_1": 45.0
+    },
+    {
+      "timestamp": "2026-08-31T04:56:20Z",
+      "latitude": 34.007,
+      "longitude": -118.007,
+      "altitude": 570.0,
+      "temperature_1": 48.0
+    }
+  ]
+}

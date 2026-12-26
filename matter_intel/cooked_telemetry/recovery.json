@@ -1,0 +1,22 @@
+{
+  "source_file": "/Users/gsc/github/python3-lab/interview2/raw_telemetry/recovery.bin",
+  "processed_at": "2026-09-17T18:57:02Z",
+  "batch_point_count": 2,
+  "accepted_point_count": 2,
+  "points": [
+    {
+      "timestamp": "2026-08-31T04:56:50Z",
+      "latitude": 34.01,
+      "longitude": -118.01,
+      "altitude": 600.0,
+      "temperature_1": 44.0
+    },
+    {
+      "timestamp": "2026-08-31T04:57:00Z",
+      "latitude": 34.011,
+      "longitude": -118.011,
+      "altitude": 610.0,
+      "temperature_1": 46.0
+    }
+  ]
+}

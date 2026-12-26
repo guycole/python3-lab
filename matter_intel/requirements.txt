@@ -1,0 +1,3 @@
+# Provided protobuf runtime for telemetry_pb2.py and examiner fixture tools.
+protobuf==6.33.6
+Flask==3.1.2

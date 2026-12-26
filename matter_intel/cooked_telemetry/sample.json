@@ -1,0 +1,50 @@
+{
+  "source_file": "/Users/gsc/github/python3-lab/interview2/raw_telemetry/sample.bin",
+  "processed_at": "2026-09-17T18:37:02Z",
+  "batch_point_count": 6,
+  "accepted_point_count": 6,
+  "points": [
+    {
+      "timestamp": "2026-08-31T04:55:10Z",
+      "latitude": 34.0,
+      "longitude": -118.0,
+      "altitude": 500.0,
+      "temperature_1": 44.9
+    },
+    {
+      "timestamp": "2026-08-31T04:55:20Z",
+      "latitude": 34.001,
+      "longitude": -118.001,
+      "altitude": 510.0,
+      "temperature_1": 45.0
+    },
+    {
+      "timestamp": "2026-08-31T04:55:30Z",
+      "latitude": 34.002,
+      "longitude": -118.002,
+      "altitude": 520.0,
+      "temperature_1": 45.1
+    },
+    {
+      "timestamp": "2026-08-31T04:55:40Z",
+      "latitude": 34.003,
+      "longitude": -118.003,
+      "altitude": 530.0,
+      "temperature_1": 46.0
+    },
+    {
+      "timestamp": "2026-08-31T04:55:50Z",
+      "latitude": 34.004,
+      "longitude": -118.004,
+      "altitude": 540.0,
+      "temperature_1": 20.0
+    },
+    {
+      "timestamp": "2026-08-31T04:56:00Z",
+      "latitude": 34.005,
+      "longitude": -118.005,
+      "altitude": 550.0,
+      "temperature_1": 40.0
+    }
+  ]
+}
